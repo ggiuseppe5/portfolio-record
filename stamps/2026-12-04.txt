@@ -1,0 +1,4 @@
+Giuseppe's portfolio record
+data_through: 2026-12-04
+sha256: 258d4157457d7d322ee5eecb9f4b743564e5f374a9363f9a207f8c88d17693a6
+published_at: 2026-12-07T18:53:55Z
